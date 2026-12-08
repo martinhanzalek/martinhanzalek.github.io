@@ -1,0 +1,1217 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adventní knihy</title>
+  <meta name="description" content="Knížky, které si doporučujeme navzájem">
+  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+  <script>try { const t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}</script>
+  <script src="./assets/search.js" defer></script>
+  <script src="./assets/theme.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">📚 Adventní knihy</a>
+      <nav class="main-nav" aria-label="Hlavní navigace">
+        <a href="./#zanry">Žánry</a>
+        <a href="./autori/">Autoři</a>
+        <a href="./doporucili/">Doporučili</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle hidden></button>
+    </div>
+  </header>
+  <main class="container">
+<section class="hero">
+  <h1>Adventní knihy</h1>
+  <p class="lead">Knížky, které si doporučujeme navzájem — 109 knih od 4 čtenářů.</p>
+  <div class="search-box" role="search">
+    <input id="search" type="search" placeholder="Hledat podle názvu, autora, žánru nebo doporučujícího…" aria-label="Hledat" autocomplete="off">
+    <kbd>/</kbd>
+  </div>
+  <nav id="zanry" class="chips" aria-label="Žánry">
+    <a class="chip" href="./zanr/scifi/" style="--chip-bg: #A4C2F4; --chip-fg: #000">scifi</a>
+
+    <a class="chip" href="./zanr/fantasy/" style="--chip-bg: #B4A7D6; --chip-fg: #000">fantasy</a>
+
+    <a class="chip" href="./zanr/krimi-detektivky/" style="--chip-bg: #CCCCCC; --chip-fg: #000">krimi, detektivky</a>
+
+    <a class="chip" href="./zanr/thriller/" style="--chip-bg: #CC0000; --chip-fg: #fff">thriller</a>
+
+    <a class="chip" href="./zanr/roman/" style="--chip-bg: #B6D7A8; --chip-fg: #000">román</a>
+
+    <a class="chip" href="./zanr/klasika/" style="--chip-bg: #FFF2CC; --chip-fg: #000">klasika</a>
+
+    <a class="chip" href="./zanr/humor/" style="--chip-bg: #FF9900; --chip-fg: #000">humor</a>
+
+    <a class="chip" href="./zanr/l-faktu-naucna-l/">l. faktu, naučná l.</a>
+
+    <a class="chip" href="./zanr/pohadky-detska-l/" style="--chip-bg: #FFFF00; --chip-fg: #000">pohádky, dětská l.</a>
+
+    <a class="chip" href="./zanr/jine/" style="--chip-bg: #E6B8AF; --chip-fg: #000">jiné</a>
+
+  </nav>
+</section>
+
+<p id="no-results" class="empty" hidden>Nic jsme nenašli. Zkuste jiný dotaz.</p>
+
+<section class="genre-section" data-genre-section style="--accent: #A4C2F4">
+  <h2><a href="./zanr/scifi/">scifi</a> <span class="count">14</span></h2>
+  <ul class="grid">
+  <li class="card" data-search="artemis andy weir scifi ada n">
+  <a class="card-link" href="./kniha/artemis-andy-weir/">
+    <img class="cover cover-card" src="./covers/artemis--andyweir.webp" alt="Obálka: Artemis" loading="lazy" decoding="async">
+
+    <span class="card-title">Artemis</span>
+  </a>
+  <span class="card-author">Andy Weir</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="draci vejce robert l forward scifi martas h">
+  <a class="card-link" href="./kniha/draci-vejce-robert-l-forward/">
+    <img class="cover cover-card" src="./covers/dracivejce--robertlforward.webp" alt="Obálka: Dračí vejce" loading="lazy" decoding="async">
+
+    <span class="card-title">Dračí vejce</span>
+  </a>
+  <span class="card-author">Robert L. Forward</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="duna frank herbert scifi glum">
+  <a class="card-link" href="./kniha/duna-frank-herbert/">
+    <img class="cover cover-card" src="./covers/duna--frankherbert.webp" alt="Obálka: Duna" loading="lazy" decoding="async">
+
+    <span class="card-title">Duna</span>
+  </a>
+  <span class="card-author">Frank Herbert</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="enderova saga orson scott card scifi glum">
+  <a class="card-link" href="./kniha/enderova-saga-orson-scott-card/">
+    <img class="cover cover-card" src="./covers/enderovasaga--orsonscottcard.webp" alt="Obálka: Enderova sága" loading="lazy" decoding="async">
+
+    <span class="card-title">Enderova sága</span>
+  </a>
+  <span class="card-author">Orson Scott Card</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="hvezdotreseni robert l forward scifi martas h">
+  <a class="card-link" href="./kniha/hvezdotreseni-robert-l-forward/">
+    <img class="cover cover-card" src="./covers/hvezdotreseni--robertlforward.webp" alt="Obálka: Hvězdotřesení" loading="lazy" decoding="async">
+
+    <span class="card-title">Hvězdotřesení</span>
+  </a>
+  <span class="card-author">Robert L. Forward</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="martan andy weir scifi ada n">
+  <a class="card-link" href="./kniha/martan-andy-weir/">
+    <img class="cover cover-card" src="./covers/martan--andyweir.webp" alt="Obálka: Marťan" loading="lazy" decoding="async">
+
+    <span class="card-title">Marťan</span>
+  </a>
+  <span class="card-author">Andy Weir</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="mycelium vilma kadleckova scifi martas h">
+  <a class="card-link" href="./kniha/mycelium-vilma-kadleckova/">
+    <img class="cover cover-card" src="./covers/mycelium--vilmakadleckova.webp" alt="Obálka: Mycelium" loading="lazy" decoding="async">
+
+    <span class="card-title">Mycelium</span>
+  </a>
+  <span class="card-author">Vilma Kadlečková</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="nimbus neal shusterman scifi martas h">
+  <a class="card-link" href="./kniha/nimbus-neal-shusterman/">
+    <img class="cover cover-card" src="./covers/nimbus--nealshusterman.webp" alt="Obálka: Nimbus" loading="lazy" decoding="async">
+
+    <span class="card-title">Nimbus</span>
+  </a>
+  <span class="card-author">Neal Shusterman</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="nonstop brian w aldiss scifi martas h">
+  <a class="card-link" href="./kniha/nonstop-brian-w-aldiss/">
+    <img class="cover cover-card" src="./covers/nonstop--brianwilsonaldiss.webp" alt="Obálka: Nonstop" loading="lazy" decoding="async">
+
+    <span class="card-title">Nonstop</span>
+  </a>
+  <span class="card-author">Brian W. Aldiss</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="problem tri teles liou cch sin scifi glum">
+  <a class="card-link" href="./kniha/problem-tri-teles-liou-cch-sin/">
+    <img class="cover cover-card" src="./covers/problemtriteles--lijoucchsin.webp" alt="Obálka: Problém tří těles" loading="lazy" decoding="async">
+
+    <span class="card-title">Problém tří těles</span>
+  </a>
+  <span class="card-author">Liou Cch&#39;-sin</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="silo hugh howey scifi martas h">
+  <a class="card-link" href="./kniha/silo-hugh-howey/">
+    <img class="cover cover-card" src="./covers/silo--hughhowey.webp" alt="Obálka: Silo" loading="lazy" decoding="async">
+
+    <span class="card-title">Silo</span>
+  </a>
+  <span class="card-author">Hugh Howey</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="smrtka neal shusterman scifi martas h">
+  <a class="card-link" href="./kniha/smrtka-neal-shusterman/">
+    <img class="cover cover-card" src="./covers/smrtka--nealshusterman.webp" alt="Obálka: Smrtka" loading="lazy" decoding="async">
+
+    <span class="card-title">Smrtka</span>
+  </a>
+  <span class="card-author">Neal Shusterman</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="spasitel andy weir scifi ada n">
+  <a class="card-link" href="./kniha/spasitel-andy-weir/">
+    <img class="cover cover-card" src="./covers/spasitel--andyweir.webp" alt="Obálka: Spasitel" loading="lazy" decoding="async">
+
+    <span class="card-title">Spasitel</span>
+  </a>
+  <span class="card-author">Andy Weir</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="zvon neal shusterman scifi martas h">
+  <a class="card-link" href="./kniha/zvon-neal-shusterman/">
+    <img class="cover cover-card" src="./covers/zvon--nealshusterman.webp" alt="Obálka: Zvon" loading="lazy" decoding="async">
+
+    <span class="card-title">Zvon</span>
+  </a>
+  <span class="card-author">Neal Shusterman</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+</ul>
+
+</section>
+<section class="genre-section" data-genre-section style="--accent: #B4A7D6">
+  <h2><a href="./zanr/fantasy/">fantasy</a> <span class="count">34</span></h2>
+  <ul class="grid">
+  <li class="card" data-search="13 a pul zivota kapitana modreho medveda walter moers fantasy glum">
+  <a class="card-link" href="./kniha/13-a-pul-zivota-kapitana-modreho-medveda-walter-moers/">
+    <img class="cover cover-card" src="./covers/13apulzivotakapitanamodrehomedveda--waltermoers.webp" alt="Obálka: 13 a půl života kapitána Modrého medvěda" loading="lazy" decoding="async">
+
+    <span class="card-title">13 a půl života kapitána Modrého medvěda</span>
+  </a>
+  <span class="card-author">Walter Moers</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="archiv bourne zare brandon sanderson fantasy glum">
+  <a class="card-link" href="./kniha/archiv-bourne-zare-brandon-sanderson/">
+    <img class="cover cover-card" src="./covers/archivbournezare--brandonsanderson.webp" alt="Obálka: Archiv bouřné záře" loading="lazy" decoding="async">
+
+    <span class="card-title">Archiv bouřné záře</span>
+  </a>
+  <span class="card-author">Brandon Sanderson</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="bozi hrob jay kristoff fantasy martas h">
+  <a class="card-link" href="./kniha/bozi-hrob-jay-kristoff/">
+    <img class="cover cover-card" src="./covers/bozihrob--jaykristoff.webp" alt="Obálka: Boží hrob" loading="lazy" decoding="async">
+
+    <span class="card-title">Boží hrob</span>
+  </a>
+  <span class="card-author">Jay Kristoff</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="buch terry pratchett fantasy glum">
+  <a class="card-link" href="./kniha/buch-terry-pratchett/">
+    <img class="cover cover-card" src="./covers/buch--terrypratchett.webp" alt="Obálka: Buch!" loading="lazy" decoding="async">
+
+    <span class="card-title">Buch!</span>
+  </a>
+  <span class="card-author">Terry Pratchett</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="fantom robert holdstock fantasy rissie">
+  <a class="card-link" href="./kniha/fantom-robert-holdstock/">
+    <img class="cover cover-card" src="./covers/fantom--robertholdstock.webp" alt="Obálka: Fantom" loading="lazy" decoding="async">
+
+    <span class="card-title">Fantom</span>
+  </a>
+  <span class="card-author">Robert Holdstock</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+  <li class="card" data-search="golema a dzin v new yorku helene wecker fantasy martas h">
+  <a class="card-link" href="./kniha/golema-a-dzin-v-new-yorku-helene-wecker/">
+    <img class="cover cover-card" src="./covers/golemaadzinvnewyorku--heleneweckerova.webp" alt="Obálka: Golema a džin v New Yorku" loading="lazy" decoding="async">
+
+    <span class="card-title">Golema a džin v New Yorku</span>
+  </a>
+  <span class="card-author">Helene Wecker</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="harry potter j k rowling jack thorne john tiffany fantasy glum">
+  <a class="card-link" href="./kniha/harry-potter-j-k-rowling/">
+    <img class="cover cover-card" src="./covers/harrypotter--jkrowling.webp" alt="Obálka: Harry Potter" loading="lazy" decoding="async">
+
+    <span class="card-title">Harry Potter</span>
+  </a>
+  <span class="card-author">J. K. Rowling, Jack Thorne, John Tiffany</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="hlidka sergej lukjanenko vladimir vasiljev fantasy glum">
+  <a class="card-link" href="./kniha/hlidka-sergej-lukjanenko/">
+    <img class="cover cover-card" src="./covers/hlidka--sergejlukjanenko.webp" alt="Obálka: Hlídka" loading="lazy" decoding="async">
+
+    <span class="card-title">Hlídka</span>
+  </a>
+  <span class="card-author">Sergej Lukjaněnko, Vladimir Vasiljev</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="hra o truny george r r martin fantasy glum martas h">
+  <a class="card-link" href="./kniha/hra-o-truny-george-r-r-martin/">
+    <img class="cover cover-card" src="./covers/hraotruny--georgerrmartin.webp" alt="Obálka: Hra o trůny" loading="lazy" decoding="async">
+
+    <span class="card-title">Hra o trůny</span>
+  </a>
+  <span class="card-author">George R. R. Martin</span>
+  <span class="card-by">Glum, Martas H.</span>
+</li>
+
+  <li class="card" data-search="hrrr na ne terry pratchett fantasy glum">
+  <a class="card-link" href="./kniha/hrrr-na-ne-terry-pratchett/">
+    <img class="cover cover-card" src="./covers/hrrrnane--terrypratchett.webp" alt="Obálka: Hrrr na ně!" loading="lazy" decoding="async">
+
+    <span class="card-title">Hrrr na ně!</span>
+  </a>
+  <span class="card-author">Terry Pratchett</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="hvezdny prach neil gaiman fantasy martas h">
+  <a class="card-link" href="./kniha/hvezdny-prach-neil-gaiman/">
+    <img class="cover cover-card" src="./covers/hvezdnyprach--neilgaiman.webp" alt="Obálka: Hvězdný prach" loading="lazy" decoding="async">
+
+    <span class="card-title">Hvězdný prach</span>
+  </a>
+  <span class="card-author">Neil Gaiman</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="kralove wyldu nicholas eames fantasy martas h">
+  <a class="card-link" href="./kniha/kralove-wyldu-nicholas-eames/">
+    <img class="cover cover-card" src="./covers/kralovewyldu--nicholaseames.webp" alt="Obálka: Králové Wyldu" loading="lazy" decoding="async">
+
+    <span class="card-title">Králové Wyldu</span>
+  </a>
+  <span class="card-author">Nicholas Eames</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="kronika kralovraha patrick rothfuss fantasy glum">
+  <a class="card-link" href="./kniha/kronika-kralovraha-patrick-rothfuss/">
+    <img class="cover cover-card" src="./covers/kronikakralovraha--patrickrothfuss.webp" alt="Obálka: Kronika Královraha" loading="lazy" decoding="async">
+
+    <span class="card-title">Kronika Královraha</span>
+  </a>
+  <span class="card-author">Patrick Rothfuss</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="krvava ruze nicholas eames fantasy martas h">
+  <a class="card-link" href="./kniha/krvava-ruze-nicholas-eames/">
+    <img class="cover cover-card" src="./covers/krvavaruze--nicholaseames.webp" alt="Obálka: Krvavá růže" loading="lazy" decoding="async">
+
+    <span class="card-title">Krvavá růže</span>
+  </a>
+  <span class="card-author">Nicholas Eames</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="lovci monster larry correia bryan thomas schmidt kolektiv autoru sarah a hoyt alex drescher kristyna snegonova jakub marik karel dolezal jakub hoza jiri pavlovsky michaela merglova martin paytok oskar fuchs frantisek kotleta fantasy martas h">
+  <a class="card-link" href="./kniha/lovci-monster-larry-correia/">
+    <img class="cover cover-card" src="./covers/lovcimonster--larrycorreia.webp" alt="Obálka: Lovci monster" loading="lazy" decoding="async">
+
+    <span class="card-title">Lovci monster</span>
+  </a>
+  <span class="card-author">Larry Correia, Bryan Thomas Schmidt, Kolektiv autorů, Sarah A. Hoyt, Alex Drescher, Kristýna Sněgoňová, Jakub Mařík, Karel Doležal, Jakub Hoza, Jiří Pavlovský, Michaela Merglová, Martin Paytok, Oskar Fuchs, František Kotleta</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="mesto snicich knih walter moers fantasy rissie">
+  <a class="card-link" href="./kniha/mesto-snicich-knih-walter-moers/">
+    <img class="cover cover-card" src="./covers/mestosnicichknih--waltermoers.webp" alt="Obálka: Město snících knih" loading="lazy" decoding="async">
+
+    <span class="card-title">Město snících knih</span>
+  </a>
+  <span class="card-author">Walter Moers</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+  <li class="card" data-search="mistborn brandon sanderson fantasy glum">
+  <a class="card-link" href="./kniha/mistborn-brandon-sanderson/">
+    <img class="cover cover-card" src="./covers/mistborn--brandonsanderson.webp" alt="Obálka: Mistborn" loading="lazy" decoding="async">
+
+    <span class="card-title">Mistborn</span>
+  </a>
+  <span class="card-author">Brandon Sanderson</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="muzi ve zbrani terry pratchett fantasy glum">
+  <a class="card-link" href="./kniha/muzi-ve-zbrani-terry-pratchett/">
+    <img class="cover cover-card" src="./covers/muzivezbrani--terrypratchett.webp" alt="Obálka: Muži ve zbrani" loading="lazy" decoding="async">
+
+    <span class="card-title">Muži ve zbrani</span>
+  </a>
+  <span class="card-author">Terry Pratchett</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="nikdykde neil gaiman fantasy martas h">
+  <a class="card-link" href="./kniha/nikdykde-neil-gaiman/">
+    <img class="cover cover-card" src="./covers/nikdykde--neilgaiman.webp" alt="Obálka: Nikdykde" loading="lazy" decoding="async">
+
+    <span class="card-title">Nikdykde</span>
+  </a>
+  <span class="card-author">Neil Gaiman</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="nikdynoc jay kristoff fantasy martas h">
+  <a class="card-link" href="./kniha/nikdynoc-jay-kristoff/">
+    <img class="cover cover-card" src="./covers/nikdynoc--jaykristoff.webp" alt="Obálka: Nikdynoc" loading="lazy" decoding="async">
+
+    <span class="card-title">Nikdynoc</span>
+  </a>
+  <span class="card-author">Jay Kristoff</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="nocni hlidka terry pratchett fantasy glum">
+  <a class="card-link" href="./kniha/nocni-hlidka-terry-pratchett/">
+    <img class="cover cover-card" src="./covers/nocnihlidka--terrypratchett.webp" alt="Obálka: Noční hlídka" loading="lazy" decoding="async">
+
+    <span class="card-title">Noční hlídka</span>
+  </a>
+  <span class="card-author">Terry Pratchett</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="nohy z jilu terry pratchett fantasy glum">
+  <a class="card-link" href="./kniha/nohy-z-jilu-terry-pratchett/">
+    <img class="cover cover-card" src="./covers/nohyzjilu--terrypratchett.webp" alt="Obálka: Nohy z jílu" loading="lazy" decoding="async">
+
+    <span class="card-title">Nohy z jílu</span>
+  </a>
+  <span class="card-author">Terry Pratchett</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="pan prstenu j r r tolkien fantasy glum">
+  <a class="card-link" href="./kniha/pan-prstenu-j-r-r-tolkien/">
+    <img class="cover cover-card" src="./covers/panprstenu--jrrtolkien.webp" alt="Obálka: Pán Prstenů" loading="lazy" decoding="async">
+
+    <span class="card-title">Pán Prstenů</span>
+  </a>
+  <span class="card-author">J. R. R. Tolkien</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="paty elefant terry pratchett fantasy glum">
+  <a class="card-link" href="./kniha/paty-elefant-terry-pratchett/">
+    <img class="cover cover-card" src="./covers/patyelefant--terrypratchett.webp" alt="Obálka: Pátý elefant" loading="lazy" decoding="async">
+
+    <span class="card-title">Pátý elefant</span>
+  </a>
+  <span class="card-author">Terry Pratchett</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="pisen krve anthony ryan fantasy glum">
+  <a class="card-link" href="./kniha/pisen-krve-anthony-ryan/">
+    <img class="cover cover-card" src="./covers/pisenkrve--anthonyryan.webp" alt="Obálka: Píseň krve" loading="lazy" decoding="async">
+
+    <span class="card-title">Píseň krve</span>
+  </a>
+  <span class="card-author">Anthony Ryan</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="prohnile mesto leigh bardugo fantasy ada n">
+  <a class="card-link" href="./kniha/prohnile-mesto-leigh-bardugo/">
+    <img class="cover cover-card" src="./covers/prohnilemesto--leighbardugo.webp" alt="Obálka: Prohnilé město" loading="lazy" decoding="async">
+
+    <span class="card-title">Prohnilé město</span>
+  </a>
+  <span class="card-author">Leigh Bardugo</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="rozetmeni jay kristoff fantasy martas h">
+  <a class="card-link" href="./kniha/rozetmeni-jay-kristoff/">
+    <img class="cover cover-card" src="./covers/rozetmeni--jaykristoff.webp" alt="Obálka: Rozetmění" loading="lazy" decoding="async">
+
+    <span class="card-title">Rozetmění</span>
+  </a>
+  <span class="card-author">Jay Kristoff</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="sandman neil gaiman frank quitely p craig russell fantasy martas h">
+  <a class="card-link" href="./kniha/sandman-neil-gaiman/">
+    <img class="cover cover-card" src="./covers/sandman--neilgaiman.webp" alt="Obálka: Sandman" loading="lazy" decoding="async">
+
+    <span class="card-title">Sandman</span>
+  </a>
+  <span class="card-author">Neil Gaiman, Frank Quitely, P. Craig Russell</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="sest vran leigh bardugo fantasy ada n">
+  <a class="card-link" href="./kniha/sest-vran-leigh-bardugo/">
+    <img class="cover cover-card" src="./covers/sestvran--leighbardugo.webp" alt="Obálka: Šest vran" loading="lazy" decoding="async">
+
+    <span class="card-title">Šest vran</span>
+  </a>
+  <span class="card-author">Leigh Bardugo</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="snupec terry pratchett fantasy glum">
+  <a class="card-link" href="./kniha/snupec-terry-pratchett/">
+    <img class="cover cover-card" src="./covers/snupec--terrypratchett.webp" alt="Obálka: Šňupec" loading="lazy" decoding="async">
+
+    <span class="card-title">Šňupec</span>
+  </a>
+  <span class="card-author">Terry Pratchett</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="straze straze terry pratchett fantasy glum">
+  <a class="card-link" href="./kniha/straze-straze-terry-pratchett/">
+    <img class="cover cover-card" src="./covers/strazestraze--terrypratchett.webp" alt="Obálka: Stráže! Stráže!" loading="lazy" decoding="async">
+
+    <span class="card-title">Stráže! Stráže!</span>
+  </a>
+  <span class="card-author">Terry Pratchett</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="uzasna zemeplocha terry pratchett fantasy martas h">
+  <a class="card-link" href="./kniha/uzasna-zemeplocha-terry-pratchett/">
+    <img class="cover cover-card" src="./covers/uzasnazemeplocha--terrypratchett.webp" alt="Obálka: Úžasná Zeměplocha" loading="lazy" decoding="async">
+
+    <span class="card-title">Úžasná Zeměplocha</span>
+  </a>
+  <span class="card-author">Terry Pratchett</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="zaklinac mec osudu andrzej sapkowski fantasy glum">
+  <a class="card-link" href="./kniha/zaklinac-mec-osudu-andrzej-sapkowski/">
+    <img class="cover cover-card" src="./covers/zaklinacmecosudu--andrzejsapkowski.webp" alt="Obálka: Zaklínač: Meč osudu" loading="lazy" decoding="async">
+
+    <span class="card-title">Zaklínač: Meč osudu</span>
+  </a>
+  <span class="card-author">Andrzej Sapkowski</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="zaklinac posledni prani andrzej sapkowski fantasy glum">
+  <a class="card-link" href="./kniha/zaklinac-posledni-prani-andrzej-sapkowski/">
+    <img class="cover cover-card" src="./covers/zaklinacposledniprani--andrzejsapkowski.webp" alt="Obálka: Zaklínač: Poslední přání" loading="lazy" decoding="async">
+
+    <span class="card-title">Zaklínač: Poslední přání</span>
+  </a>
+  <span class="card-author">Andrzej Sapkowski</span>
+  <span class="card-by">Glum</span>
+</li>
+
+</ul>
+
+</section>
+<section class="genre-section" data-genre-section style="--accent: #CCCCCC">
+  <h2><a href="./zanr/krimi-detektivky/">krimi, detektivky</a> <span class="count">6</span></h2>
+  <ul class="grid">
+  <li class="card" data-search="cit slecny smily pro snih peter h eg krimi detektivky ada n">
+  <a class="card-link" href="./kniha/cit-slecny-smily-pro-snih-peter-hoeg/">
+    <img class="cover cover-card" src="./covers/citslecnysmilyprosnih--peterhoeg.webp" alt="Obálka: Cit slečny Smily pro sníh" loading="lazy" decoding="async">
+
+    <span class="card-title">Cit slečny Smily pro sníh</span>
+  </a>
+  <span class="card-author">Peter Høeg</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="deset malych cernousku agatha christie krimi detektivky rissie">
+  <a class="card-link" href="./kniha/deset-malych-cernousku-agatha-christie/">
+    <img class="cover cover-card" src="./covers/desetmalychcernousku--agathachristie.webp" alt="Obálka: Deset malých černoušků" loading="lazy" decoding="async">
+
+    <span class="card-title">Deset malých černoušků</span>
+  </a>
+  <span class="card-author">Agatha Christie</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+  <li class="card" data-search="milenium stieg larsson david lagercrantz karin smirnoff krimi detektivky glum">
+  <a class="card-link" href="./kniha/milenium-stieg-larsson/">
+    <img class="cover cover-card" src="./covers/milenium--stieglarsson.webp" alt="Obálka: Milénium" loading="lazy" decoding="async">
+
+    <span class="card-title">Milénium</span>
+  </a>
+  <span class="card-author">Stieg Larsson, David Lagercrantz, Karin Smirnoff</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="pes baskervillsky arthur conan doyle krimi detektivky rissie">
+  <a class="card-link" href="./kniha/pes-baskervillsky-arthur-conan-doyle/">
+    <img class="cover cover-card" src="./covers/pesbaskervillsky--arthurcdoyle.webp" alt="Obálka: Pes Baskervillský" loading="lazy" decoding="async">
+
+    <span class="card-title">Pes Baskervillský</span>
+  </a>
+  <span class="card-author">Arthur Conan Doyle</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+  <li class="card" data-search="sberatel kosti jeffery deaver krimi detektivky glum">
+  <a class="card-link" href="./kniha/sberatel-kosti-jeffery-deaver/">
+    <img class="cover cover-card" src="./covers/sberatelkosti--jefferydeaver.webp" alt="Obálka: Sběratel kostí" loading="lazy" decoding="async">
+
+    <span class="card-title">Sběratel kostí</span>
+  </a>
+  <span class="card-author">Jeffery Deaver</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="snehulak jo nesb krimi detektivky glum">
+  <a class="card-link" href="./kniha/snehulak-jo-nesbo/">
+    <img class="cover cover-card" src="./covers/snehulak--jonesbo.webp" alt="Obálka: Sněhulák" loading="lazy" decoding="async">
+
+    <span class="card-title">Sněhulák</span>
+  </a>
+  <span class="card-author">Jo Nesbø</span>
+  <span class="card-by">Glum</span>
+</li>
+
+</ul>
+
+</section>
+<section class="genre-section" data-genre-section style="--accent: #CC0000">
+  <h2><a href="./zanr/thriller/">thriller</a> <span class="count">1</span></h2>
+  <ul class="grid">
+  <li class="card" data-search="ikona frederick forsyth thriller glum">
+  <a class="card-link" href="./kniha/ikona-frederick-forsyth/">
+    <img class="cover cover-card" src="./covers/ikona--frederickforsyth.webp" alt="Obálka: Ikona" loading="lazy" decoding="async">
+
+    <span class="card-title">Ikona</span>
+  </a>
+  <span class="card-author">Frederick Forsyth</span>
+  <span class="card-by">Glum</span>
+</li>
+
+</ul>
+
+</section>
+<section class="genre-section" data-genre-section style="--accent: #B6D7A8">
+  <h2><a href="./zanr/roman/">román</a> <span class="count">28</span></h2>
+  <ul class="grid">
+  <li class="card" data-search="atlas mraku david mitchell roman martas h">
+  <a class="card-link" href="./kniha/atlas-mraku-david-mitchell/">
+    <img class="cover cover-card" src="./covers/atlasmraku--davidmitchell.webp" alt="Obálka: Atlas mraků" loading="lazy" decoding="async">
+
+    <span class="card-title">Atlas mraků</span>
+  </a>
+  <span class="card-author">David Mitchell</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="az uvidis more scarlett wilkova roman ada n">
+  <a class="card-link" href="./kniha/az-uvidis-more-scarlett-wilkova/">
+    <img class="cover cover-card" src="./covers/azuvidismore--scarletwilkova.webp" alt="Obálka: Až uvidíš moře" loading="lazy" decoding="async">
+
+    <span class="card-title">Až uvidíš moře</span>
+  </a>
+  <span class="card-author">Scarlett Wilková</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="deti zeme jean marie auel roman ada n">
+  <a class="card-link" href="./kniha/deti-zeme-jean-marie-auel/">
+    <img class="cover cover-card" src="./covers/detizeme--jeanmauelova.webp" alt="Obálka: Děti země" loading="lazy" decoding="async">
+
+    <span class="card-title">Děti země</span>
+  </a>
+  <span class="card-author">Jean Marie Auel</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="egyptan sinuhet mika waltari roman ada n">
+  <a class="card-link" href="./kniha/egyptan-sinuhet-mika-waltari/">
+    <img class="cover cover-card" src="./covers/egyptansinuhet--mikawaltari.webp" alt="Obálka: Egypťan Sinuhet" loading="lazy" decoding="async">
+
+    <span class="card-title">Egypťan Sinuhet</span>
+  </a>
+  <span class="card-author">Mika Waltari</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="hana alena mornstajnova roman ada n">
+  <a class="card-link" href="./kniha/hana-alena-mornstajnova/">
+    <img class="cover cover-card" src="./covers/hana--alenamornstajnova.webp" alt="Obálka: Hana" loading="lazy" decoding="async">
+
+    <span class="card-title">Hana</span>
+  </a>
+  <span class="card-author">Alena Mornštajnová</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="ja claudius robert graves roman ada n">
+  <a class="card-link" href="./kniha/ja-claudius-robert-graves/">
+    <img class="cover cover-card" src="./covers/jaclaudius--robertgraves.webp" alt="Obálka: Já Claudius" loading="lazy" decoding="async">
+
+    <span class="card-title">Já Claudius</span>
+  </a>
+  <span class="card-author">Robert Graves</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="kafka na pobrezi haruki murakami roman ada n">
+  <a class="card-link" href="./kniha/kafka-na-pobrezi-haruki-murakami/">
+    <img class="cover cover-card" src="./covers/kafkanapobrezi--harukimurakami.webp" alt="Obálka: Kafka na pobřeží" loading="lazy" decoding="async">
+
+    <span class="card-title">Kafka na pobřeží</span>
+  </a>
+  <span class="card-author">Haruki Murakami</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="katedrala more ildefonso falcones roman ada n">
+  <a class="card-link" href="./kniha/katedrala-more-ildefonso-falcones/">
+    <img class="cover cover-card" src="./covers/katedralamore--ildefonsofalcones.webp" alt="Obálka: Katedrála moře" loading="lazy" decoding="async">
+
+    <span class="card-title">Katedrála moře</span>
+  </a>
+  <span class="card-author">Ildefonso Falcones</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="kde zpivaji raci delia owens roman ada n">
+  <a class="card-link" href="./kniha/kde-zpivaji-raci-delia-owens/">
+    <img class="cover cover-card" src="./covers/kdezpivajiraci--deliaowens.webp" alt="Obálka: Kde zpívají raci" loading="lazy" decoding="async">
+
+    <span class="card-title">Kde zpívají raci</span>
+  </a>
+  <span class="card-author">Delia Owens</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="kmotr mario puzo roman glum">
+  <a class="card-link" href="./kniha/kmotr-mario-puzo/">
+    <img class="cover cover-card" src="./covers/kmotr--mariopuzo.webp" alt="Obálka: Kmotr" loading="lazy" decoding="async">
+
+    <span class="card-title">Kmotr</span>
+  </a>
+  <span class="card-author">Mario Puzo</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="lovec draku khaled hosseini roman ada n">
+  <a class="card-link" href="./kniha/lovec-draku-khaled-hosseini/">
+    <img class="cover cover-card" src="./covers/lovecdraku--khaledhosseini.webp" alt="Obálka: Lovec draků" loading="lazy" decoding="async">
+
+    <span class="card-title">Lovec draků</span>
+  </a>
+  <span class="card-author">Khaled Hosseini</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="mandolina kap corelliho louis de bernieres roman ada n">
+  <a class="card-link" href="./kniha/mandolina-kap-corelliho-louis-de-bernieres/">
+    <img class="cover cover-card" src="./covers/mandolinakapcorelliho--louisdebernieres.webp" alt="Obálka: Mandolína kap.Corelliho" loading="lazy" decoding="async">
+
+    <span class="card-title">Mandolína kap.Corelliho</span>
+  </a>
+  <span class="card-author">Louis de Bernières</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="nezvladatelne ditko kardinala guzmana louis de bernieres roman martas h">
+  <a class="card-link" href="./kniha/nezvladatelne-ditko-kardinala-guzmana-louis-de-bernieres/">
+    <img class="cover cover-card" src="./covers/nezvladatelneditkokardinalaguzmana--louisdebernieres.webp" alt="Obálka: Nezvladatelné dítko kardinála Guzmána" loading="lazy" decoding="async">
+
+    <span class="card-title">Nezvladatelné dítko kardinála Guzmána</span>
+  </a>
+  <span class="card-author">Louis de Bernières</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="osloveni ze tmy ladislav fuks roman ada n">
+  <a class="card-link" href="./kniha/osloveni-ze-tmy-ladislav-fuks/">
+    <img class="cover cover-card" src="./covers/oslovenizetmy--ladislavfuchs.webp" alt="Obálka: Oslovení ze tmy" loading="lazy" decoding="async">
+
+    <span class="card-title">Oslovení ze tmy</span>
+  </a>
+  <span class="card-author">Ladislav Fuks</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="ptaci bez kridel louis de bernieres roman ada n">
+  <a class="card-link" href="./kniha/ptaci-bez-kridel-louis-de-bernieres/">
+    <img class="cover cover-card" src="./covers/ptacibezkridel--louisdebernieres.webp" alt="Obálka: Ptáci bez křídel" loading="lazy" decoding="async">
+
+    <span class="card-title">Ptáci bez křídel</span>
+  </a>
+  <span class="card-author">Louis de Bernières</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="ptaci boure einar karason roman rissie">
+  <a class="card-link" href="./kniha/ptaci-boure-einar-karason/">
+    <img class="cover cover-card" src="./covers/ptaciboure--einarkarason.webp" alt="Obálka: Ptáci bouře" loading="lazy" decoding="async">
+
+    <span class="card-title">Ptáci bouře</span>
+  </a>
+  <span class="card-author">Einar Kárason</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+  <li class="card" data-search="ruka fatimy ildefonso falcones roman ada n">
+  <a class="card-link" href="./kniha/ruka-fatimy-ildefonso-falcones/">
+    <img class="cover cover-card" src="./covers/rukafatimy--ildefonsofalcones.webp" alt="Obálka: Ruka Fatimy" loading="lazy" decoding="async">
+
+    <span class="card-title">Ruka Fatimy</span>
+  </a>
+  <span class="card-author">Ildefonso Falcones</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="s eleganci jezka muriel barbery roman ada n">
+  <a class="card-link" href="./kniha/s-eleganci-jezka-muriel-barbery/">
+    <img class="cover cover-card" src="./covers/selegancijezka--murielbarberyova.webp" alt="Obálka: S elegancí ježka" loading="lazy" decoding="async">
+
+    <span class="card-title">S elegancí ježka</span>
+  </a>
+  <span class="card-author">Muriel Barbery</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="sberatel snehu jan stifter roman rissie">
+  <a class="card-link" href="./kniha/sberatel-snehu-jan-stifter/">
+    <img class="cover cover-card" src="./covers/sberatelsnehu--janstifler.webp" alt="Obálka: Sběratel sněhu" loading="lazy" decoding="async">
+
+    <span class="card-title">Sběratel sněhu</span>
+  </a>
+  <span class="card-author">Jan Štifter</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+  <li class="card" data-search="senor vivo a drogovy baron louis de bernieres roman martas h">
+  <a class="card-link" href="./kniha/senor-vivo-a-drogovy-baron-louis-de-bernieres/">
+    <img class="cover cover-card" src="./covers/senorvivoadrogovybaron--louisdebernieres.webp" alt="Obálka: Seňor Vivo a drogový baron" loading="lazy" decoding="async">
+
+    <span class="card-title">Seňor Vivo a drogový baron</span>
+  </a>
+  <span class="card-author">Louis de Bernières</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="sogun james clavell roman glum martas h">
+  <a class="card-link" href="./kniha/sogun-james-clavell/">
+    <img class="cover cover-card" src="./covers/sogun--jamesclavell.webp" alt="Obálka: Šógun" loading="lazy" decoding="async">
+
+    <span class="card-title">Šógun</span>
+  </a>
+  <span class="card-author">James Clavell</span>
+  <span class="card-by">Glum, Martas H.</span>
+</li>
+
+  <li class="card" data-search="strom zivota ivana spickova roman ada n">
+  <a class="card-link" href="./kniha/strom-zivota-ivana-spickova/">
+    <img class="cover cover-card" src="./covers/stromzivota--ivanaspickova.webp" alt="Obálka: Strom života" loading="lazy" decoding="async">
+
+    <span class="card-title">Strom života</span>
+  </a>
+  <span class="card-author">Ivana Špičková</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="tchaj pan james clavell roman martas h">
+  <a class="card-link" href="./kniha/tchaj-pan-james-clavell/">
+    <img class="cover cover-card" src="./covers/tchajpan--jamesclavell.webp" alt="Obálka: Tchaj-pan" loading="lazy" decoding="async">
+
+    <span class="card-title">Tchaj-pan</span>
+  </a>
+  <span class="card-author">James Clavell</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="tisic podzimu jacoba de zoeta david mitchell roman martas h">
+  <a class="card-link" href="./kniha/tisic-podzimu-jacoba-de-zoeta-david-mitchell/">
+    <img class="cover cover-card" src="./covers/tisicpodzimujacobadezoeta--davidmitchell.webp" alt="Obálka: Tisíc podzimů Jacoba de Zoeta" loading="lazy" decoding="async">
+
+    <span class="card-title">Tisíc podzimů Jacoba de Zoeta</span>
+  </a>
+  <span class="card-author">David Mitchell</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="tracyho tygr william saroyan roman martas h">
+  <a class="card-link" href="./kniha/tracyho-tygr-william-saroyan/">
+    <img class="cover cover-card" src="./covers/tracyhotygr--williamsaroyan.webp" alt="Obálka: Tracyho tygr" loading="lazy" decoding="async">
+
+    <span class="card-title">Tracyho tygr</span>
+  </a>
+  <span class="card-author">William Saroyan</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="valka o zadnici dona emmanuela louis de bernieres roman martas h">
+  <a class="card-link" href="./kniha/valka-o-zadnici-dona-emmanuela-louis-de-bernieres/">
+    <img class="cover cover-card" src="./covers/valkaozadnicidonaemmanuela--louisdebernieres.webp" alt="Obálka: Válka o zadnici Dona Emmanuela" loading="lazy" decoding="async">
+
+    <span class="card-title">Válka o zadnici Dona Emmanuela</span>
+  </a>
+  <span class="card-author">Louis de Bernières</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="volani netvora patrick ness roman rissie">
+  <a class="card-link" href="./kniha/volani-netvora-patrick-ness/">
+    <img class="cover cover-card" src="./covers/volaninetvora--patrickness.webp" alt="Obálka: Volání netvora" loading="lazy" decoding="async">
+
+    <span class="card-title">Volání netvora</span>
+  </a>
+  <span class="card-author">Patrick Ness</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+  <li class="card" data-search="zrzavy orm frans gunnar bengtsson roman martas h">
+  <a class="card-link" href="./kniha/zrzavy-orm-frans-gunnar-bengtsson/">
+    <img class="cover cover-card" src="./covers/zrzavyorm--fransgunnarbengtsson.webp" alt="Obálka: Zrzavý Orm" loading="lazy" decoding="async">
+
+    <span class="card-title">Zrzavý Orm</span>
+  </a>
+  <span class="card-author">Frans Gunnar Bengtsson</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+</ul>
+
+</section>
+<section class="genre-section" data-genre-section style="--accent: #FFF2CC">
+  <h2><a href="./zanr/klasika/">klasika</a> <span class="count">9</span></h2>
+  <ul class="grid">
+  <li class="card" data-search="hlava xxii joseph heller klasika rissie">
+  <a class="card-link" href="./kniha/hlava-xxii-joseph-heller/">
+    <img class="cover cover-card" src="./covers/hlavaxxii--josephheller.webp" alt="Obálka: Hlava XXII" loading="lazy" decoding="async">
+
+    <span class="card-title">Hlava XXII</span>
+  </a>
+  <span class="card-author">Joseph Heller</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+  <li class="card" data-search="mistr a marketka michail bulgakov klasika rissie">
+  <a class="card-link" href="./kniha/mistr-a-marketka-michail-bulgakov/">
+    <img class="cover cover-card" src="./covers/mistramarketka--michailbulgakov.webp" alt="Obálka: Mistr a Markétka" loading="lazy" decoding="async">
+
+    <span class="card-title">Mistr a Markétka</span>
+  </a>
+  <span class="card-author">Michail Bulgakov</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+  <li class="card" data-search="obraz doriana greye oscar wilde klasika glum">
+  <a class="card-link" href="./kniha/obraz-doriana-greye-oscar-wilde/">
+    <img class="cover cover-card" src="./covers/obrazdorianagreye--oscarwilde.webp" alt="Obálka: Obraz Doriana Greye" loading="lazy" decoding="async">
+
+    <span class="card-title">Obraz Doriana Greye</span>
+  </a>
+  <span class="card-author">Oscar Wilde</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="prilis hlucni samota bohumil hrabal klasika ada n">
+  <a class="card-link" href="./kniha/prilis-hlucni-samota-bohumil-hrabal/">
+    <img class="cover cover-card" src="./covers/prilishlucnisamota--bohumilhrabal.webp" alt="Obálka: Příliš hluční samota" loading="lazy" decoding="async">
+
+    <span class="card-title">Příliš hluční samota</span>
+  </a>
+  <span class="card-author">Bohumil Hrabal</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="prorok chalil dzibran klasika martas h">
+  <a class="card-link" href="./kniha/prorok-chalil-dzibran/">
+    <img class="cover cover-card" src="./covers/prorok--chalildzibran.webp" alt="Obálka: Prorok" loading="lazy" decoding="async">
+
+    <span class="card-title">Prorok</span>
+  </a>
+  <span class="card-author">Chalíl Džibrán</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="tulak po hvezdach jack london klasika rissie">
+  <a class="card-link" href="./kniha/tulak-po-hvezdach-jack-london/">
+    <img class="cover cover-card" src="./covers/tulakpohvezdach--jacklondon.webp" alt="Obálka: Tulák po hvězdách" loading="lazy" decoding="async">
+
+    <span class="card-title">Tulák po hvězdách</span>
+  </a>
+  <span class="card-author">Jack London</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+  <li class="card" data-search="uzka stezka do vnitrozemi macuo baso klasika martas h">
+  <a class="card-link" href="./kniha/uzka-stezka-do-vnitrozemi-macuo-baso/">
+    <img class="cover cover-card" src="./covers/uzkastezkadovnitrozemi--macuobaso.webp" alt="Obálka: Úzká stezka do vnitrozemí" loading="lazy" decoding="async">
+
+    <span class="card-title">Úzká stezka do vnitrozemí</span>
+  </a>
+  <span class="card-author">Macuo Bašó</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="volani divociny jack london klasika rissie">
+  <a class="card-link" href="./kniha/volani-divociny-jack-london/">
+    <img class="cover cover-card" src="./covers/volanidivociny--jacklondon.webp" alt="Obálka: Volání divočiny" loading="lazy" decoding="async">
+
+    <span class="card-title">Volání divočiny</span>
+  </a>
+  <span class="card-author">Jack London</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+  <li class="card" data-search="vyhodme ho z kola ven ken kesey klasika ada n">
+  <a class="card-link" href="./kniha/vyhodme-ho-z-kola-ven-ken-kesey/">
+    <img class="cover cover-card" src="./covers/vyhodmehozkolaven--kenkesey.webp" alt="Obálka: Vyhoďme ho z kola ven" loading="lazy" decoding="async">
+
+    <span class="card-title">Vyhoďme ho z kola ven</span>
+  </a>
+  <span class="card-author">Ken Kesey</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+</ul>
+
+</section>
+<section class="genre-section" data-genre-section style="--accent: #FF9900">
+  <h2><a href="./zanr/humor/">humor</a> <span class="count">1</span></h2>
+  <ul class="grid">
+  <li class="card" data-search="saturnin zdenek jirotka humor glum">
+  <a class="card-link" href="./kniha/saturnin-zdenek-jirotka/">
+    <img class="cover cover-card" src="./covers/saturnin--zdenekjirotka.webp" alt="Obálka: Saturnin" loading="lazy" decoding="async">
+
+    <span class="card-title">Saturnin</span>
+  </a>
+  <span class="card-author">Zdeněk Jirotka</span>
+  <span class="card-by">Glum</span>
+</li>
+
+</ul>
+
+</section>
+<section class="genre-section" data-genre-section style="--accent: var(--muted)">
+  <h2><a href="./zanr/l-faktu-naucna-l/">l. faktu, naučná l.</a> <span class="count">3</span></h2>
+  <ul class="grid">
+  <li class="card" data-search="algoritmy pro zivot brian christian tom griffiths l faktu naucna l martas h">
+  <a class="card-link" href="./kniha/algoritmy-pro-zivot-brian-christian/">
+    <img class="cover cover-card" src="./covers/algoritmyprozivot--brianchristian-tomgriffiths.webp" alt="Obálka: Algoritmy pro život" loading="lazy" decoding="async">
+
+    <span class="card-title">Algoritmy pro život</span>
+  </a>
+  <span class="card-author">Brian Christian, Tom Griffiths</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="podivuhodna historie sexu kate lister l faktu naucna l rissie">
+  <a class="card-link" href="./kniha/podivuhodna-historie-sexu-kate-lister/">
+    <img class="cover cover-card" src="./covers/podivuhodnahistoriesexu--katelister.webp" alt="Obálka: Podivuhodná historie sexu" loading="lazy" decoding="async">
+
+    <span class="card-title">Podivuhodná historie sexu</span>
+  </a>
+  <span class="card-author">Kate Lister</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+  <li class="card" data-search="sapiens yuval noah harari l faktu naucna l glum rissie">
+  <a class="card-link" href="./kniha/sapiens-yuval-noah-harari/">
+    <img class="cover cover-card" src="./covers/sapiens--yuvalnoahharari.webp" alt="Obálka: Sapiens" loading="lazy" decoding="async">
+
+    <span class="card-title">Sapiens</span>
+  </a>
+  <span class="card-author">Yuval Noah Harari</span>
+  <span class="card-by">Glum, Rissie</span>
+</li>
+
+</ul>
+
+</section>
+<section class="genre-section" data-genre-section style="--accent: #FFFF00">
+  <h2><a href="./zanr/pohadky-detska-l/">pohádky, dětská l.</a> <span class="count">5</span></h2>
+  <ul class="grid">
+  <li class="card" data-search="bratri lvi srdce astrid lindgren pohadky detska l rissie">
+  <a class="card-link" href="./kniha/bratri-lvi-srdce-astrid-lindgren/">
+    <img class="cover cover-card" src="./covers/bratrilvisrdce--astridlindgren.webp" alt="Obálka: Bratři lví srdce" loading="lazy" decoding="async">
+
+    <span class="card-title">Bratři lví srdce</span>
+  </a>
+  <span class="card-author">Astrid Lindgren</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+  <li class="card" data-search="h2o petr stancik pohadky detska l martas h">
+  <a class="card-link" href="./kniha/h2o-petr-stancik/">
+    <img class="cover cover-card" src="./covers/h2o--petrstancik.webp" alt="Obálka: H2O" loading="lazy" decoding="async">
+
+    <span class="card-title">H2O</span>
+  </a>
+  <span class="card-author">Petr Stančík</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="hobit cesta tam a zase zpatky j r r tolkien pohadky detska l martas h">
+  <a class="card-link" href="./kniha/hobit-cesta-tam-a-zase-zpatky-j-r-r-tolkien/">
+    <img class="cover cover-card" src="./covers/hobitcestatamazasezpatky--jrrtolkien.webp" alt="Obálka: Hobit: Cesta tam a zase zpátky" loading="lazy" decoding="async">
+
+    <span class="card-title">Hobit: Cesta tam a zase zpátky</span>
+  </a>
+  <span class="card-author">J. R. R. Tolkien</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="magor detem ivan martin jirous pohadky detska l ada n">
+  <a class="card-link" href="./kniha/magor-detem-ivan-martin-jirous/">
+    <img class="cover cover-card" src="./covers/magordetem--ivanmartinjirous.webp" alt="Obálka: Magor dětem" loading="lazy" decoding="async">
+
+    <span class="card-title">Magor dětem</span>
+  </a>
+  <span class="card-author">Ivan Martin Jirous</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="pousti a pralesem henryk sienkiewicz pohadky detska l rissie">
+  <a class="card-link" href="./kniha/pousti-a-pralesem-henryk-sienkiewicz/">
+    <img class="cover cover-card" src="./covers/poustiapralesem--henryksienkiewicz.webp" alt="Obálka: Pouští a pralesem" loading="lazy" decoding="async">
+
+    <span class="card-title">Pouští a pralesem</span>
+  </a>
+  <span class="card-author">Henryk Sienkiewicz</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+</ul>
+
+</section>
+<section class="genre-section" data-genre-section style="--accent: #E6B8AF">
+  <h2><a href="./zanr/jine/">jiné</a> <span class="count">8</span></h2>
+  <ul class="grid">
+  <li class="card" data-search="born tu run christopher mcdougall jine glum">
+  <a class="card-link" href="./kniha/born-tu-run-christopher-mcdougall/">
+    <img class="cover cover-card" src="./covers/bornturun--christophermcdougall.webp" alt="Obálka: Born tu run" loading="lazy" decoding="async">
+
+    <span class="card-title">Born tu run</span>
+  </a>
+  <span class="card-author">Christopher McDougall</span>
+  <span class="card-by">Glum</span>
+</li>
+
+  <li class="card" data-search="idioti na plavbe kolem sveta ivan orel jine martas h">
+  <a class="card-link" href="./kniha/idioti-na-plavbe-kolem-sveta-ivan-orel/">
+    <img class="cover cover-card" src="./covers/idiotinaplavbekolemsveta--ivanorel.webp" alt="Obálka: Idioti na plavbě kolem světa" loading="lazy" decoding="async">
+
+    <span class="card-title">Idioti na plavbě kolem světa</span>
+  </a>
+  <span class="card-author">Ivan Orel</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="karpatske hry miloslav nevrly jine martas h">
+  <a class="card-link" href="./kniha/karpatske-hry-miloslav-nevrly/">
+    <img class="cover cover-card" src="./covers/karpatskehry--miloslavnevrly.webp" alt="Obálka: Karpatské hry" loading="lazy" decoding="async">
+
+    <span class="card-title">Karpatské hry</span>
+  </a>
+  <span class="card-author">Miloslav Nevrlý</span>
+  <span class="card-by">Martas H.</span>
+</li>
+
+  <li class="card" data-search="lepikove prisery john kenn mortensen jine rissie">
+  <a class="card-link" href="./kniha/lepikove-prisery-john-kenn-mortensen/">
+    <img class="cover cover-card" src="./covers/lepikoveprisery--johnkennmortensen.webp" alt="Obálka: Lepíkové příšery" loading="lazy" decoding="async">
+
+    <span class="card-title">Lepíkové příšery</span>
+  </a>
+  <span class="card-author">John Kenn Mortensen</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+  <li class="card" data-search="maus art spiegelman jine rissie">
+  <a class="card-link" href="./kniha/maus-art-spiegelman/">
+    <img class="cover cover-card" src="./covers/maus--artspiegelman.webp" alt="Obálka: Maus" loading="lazy" decoding="async">
+
+    <span class="card-title">Maus</span>
+  </a>
+  <span class="card-author">Art Spiegelman</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+  <li class="card" data-search="navsteva stare damy friedrich durrenmatt jine rissie">
+  <a class="card-link" href="./kniha/navsteva-stare-damy-friedrich-durrenmatt/">
+    <img class="cover cover-card" src="./covers/navstevastaredamy--friedrichdurrenmatt.webp" alt="Obálka: Návštěva staré dámy" loading="lazy" decoding="async">
+
+    <span class="card-title">Návštěva staré dámy</span>
+  </a>
+  <span class="card-author">Friedrich Dürrenmatt</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+  <li class="card" data-search="prekrasna je nepotreba narku jan skacel jine ada n">
+  <a class="card-link" href="./kniha/prekrasna-je-nepotreba-narku-jan-skacel/">
+    <img class="cover cover-card" src="./covers/prekrasnajenepotrebanarku--janskacel.webp" alt="Obálka: Překrásná je nepotřeba nářku" loading="lazy" decoding="async">
+
+    <span class="card-title">Překrásná je nepotřeba nářku</span>
+  </a>
+  <span class="card-author">Jan Skácel</span>
+  <span class="card-by">Ada N.</span>
+</li>
+
+  <li class="card" data-search="teorie king konga virginie despentes jine rissie">
+  <a class="card-link" href="./kniha/teorie-king-konga-virginie-despentes/">
+    <img class="cover cover-card" src="./covers/teoriekingkonga--virginiedespentes.webp" alt="Obálka: Teorie King Konga" loading="lazy" decoding="async">
+
+    <span class="card-title">Teorie King Konga</span>
+  </a>
+  <span class="card-author">Virginie Despentes</span>
+  <span class="card-by">Rissie</span>
+</li>
+
+</ul>
+
+</section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      Zdroje: <a href="https://www.cbdb.cz/">ČBDB.cz</a>
+ · <a href="https://docs.google.com/spreadsheets/d/1BHKoNWGOs_FoRCJ77XrjbgBOX2IJYCrNZVnFq9lN--o/edit">Tabulka s doporučeními</a>    </div>
+  </footer>
+</body>
+</html>
