@@ -18,7 +18,7 @@
       <nav class="main-nav" aria-label="Hlavní navigace">
         <a href="./#zanry">Žánry</a>
         <a href="./autori/">Autoři</a>
-        <a href="./doporucili/">Doporučili</a>
+        <a href="./doporucili/">Kdo doporučuje</a>
       </nav>
       <button class="theme-toggle" type="button" data-theme-toggle hidden></button>
     </div>
@@ -26,10 +26,16 @@
   <main class="container">
 <section class="hero">
   <h1>Adventní knihy</h1>
-  <p class="lead">Knížky, které si doporučujeme navzájem — 109 knih od 4 čtenářů.</p>
-  <div class="search-box" role="search">
-    <input id="search" type="search" placeholder="Hledat podle názvu, autora, žánru nebo doporučujícího…" aria-label="Hledat" autocomplete="off">
-    <kbd>/</kbd>
+  <p class="lead">Knížky, které si doporučujeme navzájem — <span data-total>109 knih</span> od 4 čtenářů.</p>
+  <div class="search-row">
+    <div class="search-box" role="search">
+      <input id="search" type="search" placeholder="Hledat podle názvu, autora, žánru nebo doporučujícího…" aria-label="Hledat" autocomplete="off">
+      <kbd>/</kbd>
+    </div>
+    <div class="top-switch" role="group" aria-label="Které knihy zobrazit" data-top-switch hidden>
+      <button type="button" data-top-value="all" aria-pressed="true">Všechno</button>
+      <button type="button" data-top-value="top" aria-pressed="false">Top 10</button>
+    </div>
   </div>
   <nav id="zanry" class="chips" aria-label="Žánry">
     <a class="chip" href="./zanr/scifi/" style="--chip-bg: #A4C2F4; --chip-fg: #000">scifi</a>
@@ -55,7 +61,7 @@
   </nav>
 </section>
 
-<p id="no-results" class="empty" hidden>Nic jsme nenašli. Zkuste jiný dotaz.</p>
+<p id="no-results" class="empty" hidden>Nic jsme nenašli. Zkuste jiný dotaz<span data-top-hint hidden> nebo <button type="button" class="link-button" data-show-all>zobrazte všechno</button></span>.</p>
 
 <section class="genre-section" data-genre-section style="--accent: #A4C2F4">
   <h2><a href="./zanr/scifi/">scifi</a> <span class="count">14</span></h2>
@@ -90,7 +96,7 @@
   <span class="card-by">Glum</span>
 </li>
 
-  <li class="card" data-search="enderova saga orson scott card scifi glum">
+  <li class="card" data-search="enderova saga orson scott card scifi glum" data-top>
   <a class="card-link" href="./kniha/enderova-saga-orson-scott-card/">
     <img class="cover cover-card" src="./covers/enderovasaga--orsonscottcard.webp" alt="Obálka: Enderova sága" loading="lazy" decoding="async">
 
@@ -120,7 +126,7 @@
   <span class="card-by">Ada N.</span>
 </li>
 
-  <li class="card" data-search="mycelium vilma kadleckova scifi martas h">
+  <li class="card" data-search="mycelium vilma kadleckova scifi martas h" data-top>
   <a class="card-link" href="./kniha/mycelium-vilma-kadleckova/">
     <img class="cover cover-card" src="./covers/mycelium--vilmakadleckova.webp" alt="Obálka: Mycelium" loading="lazy" decoding="async">
 
@@ -206,7 +212,7 @@
 <section class="genre-section" data-genre-section style="--accent: #B4A7D6">
   <h2><a href="./zanr/fantasy/">fantasy</a> <span class="count">34</span></h2>
   <ul class="grid">
-  <li class="card" data-search="13 a pul zivota kapitana modreho medveda walter moers fantasy glum">
+  <li class="card" data-search="13 a pul zivota kapitana modreho medveda walter moers fantasy glum" data-top>
   <a class="card-link" href="./kniha/13-a-pul-zivota-kapitana-modreho-medveda-walter-moers/">
     <img class="cover cover-card" src="./covers/13apulzivotakapitanamodrehomedveda--waltermoers.webp" alt="Obálka: 13 a půl života kapitána Modrého medvěda" loading="lazy" decoding="async">
 
@@ -216,7 +222,7 @@
   <span class="card-by">Glum</span>
 </li>
 
-  <li class="card" data-search="archiv bourne zare brandon sanderson fantasy glum">
+  <li class="card" data-search="archiv bourne zare brandon sanderson fantasy glum" data-top>
   <a class="card-link" href="./kniha/archiv-bourne-zare-brandon-sanderson/">
     <img class="cover cover-card" src="./covers/archivbournezare--brandonsanderson.webp" alt="Obálka: Archiv bouřné záře" loading="lazy" decoding="async">
 
@@ -226,7 +232,7 @@
   <span class="card-by">Glum</span>
 </li>
 
-  <li class="card" data-search="bozi hrob jay kristoff fantasy martas h">
+  <li class="card" data-search="bozi hrob jay kristoff fantasy martas h" data-top>
   <a class="card-link" href="./kniha/bozi-hrob-jay-kristoff/">
     <img class="cover cover-card" src="./covers/bozihrob--jaykristoff.webp" alt="Obálka: Boží hrob" loading="lazy" decoding="async">
 
@@ -236,7 +242,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="buch terry pratchett fantasy glum">
+  <li class="card" data-search="buch terry pratchett fantasy glum" data-top>
   <a class="card-link" href="./kniha/buch-terry-pratchett/">
     <img class="cover cover-card" src="./covers/buch--terrypratchett.webp" alt="Obálka: Buch!" loading="lazy" decoding="async">
 
@@ -246,7 +252,7 @@
   <span class="card-by">Glum</span>
 </li>
 
-  <li class="card" data-search="fantom robert holdstock fantasy rissie">
+  <li class="card" data-search="fantom robert holdstock fantasy rissie" data-top>
   <a class="card-link" href="./kniha/fantom-robert-holdstock/">
     <img class="cover cover-card" src="./covers/fantom--robertholdstock.webp" alt="Obálka: Fantom" loading="lazy" decoding="async">
 
@@ -286,7 +292,7 @@
   <span class="card-by">Glum</span>
 </li>
 
-  <li class="card" data-search="hra o truny george r r martin fantasy glum martas h">
+  <li class="card" data-search="hra o truny george r r martin fantasy glum martas h" data-top>
   <a class="card-link" href="./kniha/hra-o-truny-george-r-r-martin/">
     <img class="cover cover-card" src="./covers/hraotruny--georgerrmartin.webp" alt="Obálka: Hra o trůny" loading="lazy" decoding="async">
 
@@ -296,7 +302,7 @@
   <span class="card-by">Glum, Martas H.</span>
 </li>
 
-  <li class="card" data-search="hrrr na ne terry pratchett fantasy glum">
+  <li class="card" data-search="hrrr na ne terry pratchett fantasy glum" data-top>
   <a class="card-link" href="./kniha/hrrr-na-ne-terry-pratchett/">
     <img class="cover cover-card" src="./covers/hrrrnane--terrypratchett.webp" alt="Obálka: Hrrr na ně!" loading="lazy" decoding="async">
 
@@ -316,7 +322,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="kralove wyldu nicholas eames fantasy martas h">
+  <li class="card" data-search="kralove wyldu nicholas eames fantasy martas h" data-top>
   <a class="card-link" href="./kniha/kralove-wyldu-nicholas-eames/">
     <img class="cover cover-card" src="./covers/kralovewyldu--nicholaseames.webp" alt="Obálka: Králové Wyldu" loading="lazy" decoding="async">
 
@@ -326,7 +332,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="kronika kralovraha patrick rothfuss fantasy glum">
+  <li class="card" data-search="kronika kralovraha patrick rothfuss fantasy glum" data-top>
   <a class="card-link" href="./kniha/kronika-kralovraha-patrick-rothfuss/">
     <img class="cover cover-card" src="./covers/kronikakralovraha--patrickrothfuss.webp" alt="Obálka: Kronika Královraha" loading="lazy" decoding="async">
 
@@ -336,7 +342,7 @@
   <span class="card-by">Glum</span>
 </li>
 
-  <li class="card" data-search="krvava ruze nicholas eames fantasy martas h">
+  <li class="card" data-search="krvava ruze nicholas eames fantasy martas h" data-top>
   <a class="card-link" href="./kniha/krvava-ruze-nicholas-eames/">
     <img class="cover cover-card" src="./covers/krvavaruze--nicholaseames.webp" alt="Obálka: Krvavá růže" loading="lazy" decoding="async">
 
@@ -356,7 +362,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="mesto snicich knih walter moers fantasy rissie">
+  <li class="card" data-search="mesto snicich knih walter moers fantasy rissie" data-top>
   <a class="card-link" href="./kniha/mesto-snicich-knih-walter-moers/">
     <img class="cover cover-card" src="./covers/mestosnicichknih--waltermoers.webp" alt="Obálka: Město snících knih" loading="lazy" decoding="async">
 
@@ -376,7 +382,7 @@
   <span class="card-by">Glum</span>
 </li>
 
-  <li class="card" data-search="muzi ve zbrani terry pratchett fantasy glum">
+  <li class="card" data-search="muzi ve zbrani terry pratchett fantasy glum" data-top>
   <a class="card-link" href="./kniha/muzi-ve-zbrani-terry-pratchett/">
     <img class="cover cover-card" src="./covers/muzivezbrani--terrypratchett.webp" alt="Obálka: Muži ve zbrani" loading="lazy" decoding="async">
 
@@ -386,7 +392,7 @@
   <span class="card-by">Glum</span>
 </li>
 
-  <li class="card" data-search="nikdykde neil gaiman fantasy martas h">
+  <li class="card" data-search="nikdykde neil gaiman fantasy martas h" data-top>
   <a class="card-link" href="./kniha/nikdykde-neil-gaiman/">
     <img class="cover cover-card" src="./covers/nikdykde--neilgaiman.webp" alt="Obálka: Nikdykde" loading="lazy" decoding="async">
 
@@ -396,7 +402,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="nikdynoc jay kristoff fantasy martas h">
+  <li class="card" data-search="nikdynoc jay kristoff fantasy martas h" data-top>
   <a class="card-link" href="./kniha/nikdynoc-jay-kristoff/">
     <img class="cover cover-card" src="./covers/nikdynoc--jaykristoff.webp" alt="Obálka: Nikdynoc" loading="lazy" decoding="async">
 
@@ -406,7 +412,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="nocni hlidka terry pratchett fantasy glum">
+  <li class="card" data-search="nocni hlidka terry pratchett fantasy glum" data-top>
   <a class="card-link" href="./kniha/nocni-hlidka-terry-pratchett/">
     <img class="cover cover-card" src="./covers/nocnihlidka--terrypratchett.webp" alt="Obálka: Noční hlídka" loading="lazy" decoding="async">
 
@@ -416,7 +422,7 @@
   <span class="card-by">Glum</span>
 </li>
 
-  <li class="card" data-search="nohy z jilu terry pratchett fantasy glum">
+  <li class="card" data-search="nohy z jilu terry pratchett fantasy glum" data-top>
   <a class="card-link" href="./kniha/nohy-z-jilu-terry-pratchett/">
     <img class="cover cover-card" src="./covers/nohyzjilu--terrypratchett.webp" alt="Obálka: Nohy z jílu" loading="lazy" decoding="async">
 
@@ -426,7 +432,7 @@
   <span class="card-by">Glum</span>
 </li>
 
-  <li class="card" data-search="pan prstenu j r r tolkien fantasy glum">
+  <li class="card" data-search="pan prstenu j r r tolkien fantasy glum" data-top>
   <a class="card-link" href="./kniha/pan-prstenu-j-r-r-tolkien/">
     <img class="cover cover-card" src="./covers/panprstenu--jrrtolkien.webp" alt="Obálka: Pán Prstenů" loading="lazy" decoding="async">
 
@@ -436,7 +442,7 @@
   <span class="card-by">Glum</span>
 </li>
 
-  <li class="card" data-search="paty elefant terry pratchett fantasy glum">
+  <li class="card" data-search="paty elefant terry pratchett fantasy glum" data-top>
   <a class="card-link" href="./kniha/paty-elefant-terry-pratchett/">
     <img class="cover cover-card" src="./covers/patyelefant--terrypratchett.webp" alt="Obálka: Pátý elefant" loading="lazy" decoding="async">
 
@@ -456,7 +462,7 @@
   <span class="card-by">Glum</span>
 </li>
 
-  <li class="card" data-search="prohnile mesto leigh bardugo fantasy ada n">
+  <li class="card" data-search="prohnile mesto leigh bardugo fantasy ada n" data-top>
   <a class="card-link" href="./kniha/prohnile-mesto-leigh-bardugo/">
     <img class="cover cover-card" src="./covers/prohnilemesto--leighbardugo.webp" alt="Obálka: Prohnilé město" loading="lazy" decoding="async">
 
@@ -466,7 +472,7 @@
   <span class="card-by">Ada N.</span>
 </li>
 
-  <li class="card" data-search="rozetmeni jay kristoff fantasy martas h">
+  <li class="card" data-search="rozetmeni jay kristoff fantasy martas h" data-top>
   <a class="card-link" href="./kniha/rozetmeni-jay-kristoff/">
     <img class="cover cover-card" src="./covers/rozetmeni--jaykristoff.webp" alt="Obálka: Rozetmění" loading="lazy" decoding="async">
 
@@ -476,7 +482,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="sandman neil gaiman frank quitely p craig russell fantasy martas h">
+  <li class="card" data-search="sandman neil gaiman frank quitely p craig russell fantasy martas h" data-top>
   <a class="card-link" href="./kniha/sandman-neil-gaiman/">
     <img class="cover cover-card" src="./covers/sandman--neilgaiman.webp" alt="Obálka: Sandman" loading="lazy" decoding="async">
 
@@ -486,7 +492,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="sest vran leigh bardugo fantasy ada n">
+  <li class="card" data-search="sest vran leigh bardugo fantasy ada n" data-top>
   <a class="card-link" href="./kniha/sest-vran-leigh-bardugo/">
     <img class="cover cover-card" src="./covers/sestvran--leighbardugo.webp" alt="Obálka: Šest vran" loading="lazy" decoding="async">
 
@@ -496,7 +502,7 @@
   <span class="card-by">Ada N.</span>
 </li>
 
-  <li class="card" data-search="snupec terry pratchett fantasy glum">
+  <li class="card" data-search="snupec terry pratchett fantasy glum" data-top>
   <a class="card-link" href="./kniha/snupec-terry-pratchett/">
     <img class="cover cover-card" src="./covers/snupec--terrypratchett.webp" alt="Obálka: Šňupec" loading="lazy" decoding="async">
 
@@ -506,7 +512,7 @@
   <span class="card-by">Glum</span>
 </li>
 
-  <li class="card" data-search="straze straze terry pratchett fantasy glum">
+  <li class="card" data-search="straze straze terry pratchett fantasy glum" data-top>
   <a class="card-link" href="./kniha/straze-straze-terry-pratchett/">
     <img class="cover cover-card" src="./covers/strazestraze--terrypratchett.webp" alt="Obálka: Stráže! Stráže!" loading="lazy" decoding="async">
 
@@ -516,7 +522,7 @@
   <span class="card-by">Glum</span>
 </li>
 
-  <li class="card" data-search="uzasna zemeplocha terry pratchett fantasy martas h">
+  <li class="card" data-search="uzasna zemeplocha terry pratchett fantasy martas h" data-top>
   <a class="card-link" href="./kniha/uzasna-zemeplocha-terry-pratchett/">
     <img class="cover cover-card" src="./covers/uzasnazemeplocha--terrypratchett.webp" alt="Obálka: Úžasná Zeměplocha" loading="lazy" decoding="async">
 
@@ -552,7 +558,7 @@
 <section class="genre-section" data-genre-section style="--accent: #D9D9D9">
   <h2><a href="./zanr/krimi-detektivky/">krimi, detektivky</a> <span class="count">6</span></h2>
   <ul class="grid">
-  <li class="card" data-search="cit slecny smily pro snih peter h eg krimi detektivky ada n">
+  <li class="card" data-search="cit slecny smily pro snih peter h eg krimi detektivky ada n" data-top>
   <a class="card-link" href="./kniha/cit-slecny-smily-pro-snih-peter-hoeg/">
     <img class="cover cover-card" src="./covers/citslecnysmilyprosnih--peterhoeg.webp" alt="Obálka: Cit slečny Smily pro sníh" loading="lazy" decoding="async">
 
@@ -562,7 +568,7 @@
   <span class="card-by">Ada N.</span>
 </li>
 
-  <li class="card" data-search="deset malych cernousku agatha christie krimi detektivky rissie">
+  <li class="card" data-search="deset malych cernousku agatha christie krimi detektivky rissie" data-top>
   <a class="card-link" href="./kniha/deset-malych-cernousku-agatha-christie/">
     <img class="cover cover-card" src="./covers/desetmalychcernousku--agathachristie.webp" alt="Obálka: Deset malých černoušků" loading="lazy" decoding="async">
 
@@ -572,7 +578,7 @@
   <span class="card-by">Rissie</span>
 </li>
 
-  <li class="card" data-search="milenium stieg larsson david lagercrantz karin smirnoff krimi detektivky glum">
+  <li class="card" data-search="milenium stieg larsson david lagercrantz karin smirnoff krimi detektivky glum" data-top>
   <a class="card-link" href="./kniha/milenium-stieg-larsson/">
     <img class="cover cover-card" src="./covers/milenium--stieglarsson.webp" alt="Obálka: Milénium" loading="lazy" decoding="async">
 
@@ -602,7 +608,7 @@
   <span class="card-by">Glum</span>
 </li>
 
-  <li class="card" data-search="snehulak jo nesb krimi detektivky glum">
+  <li class="card" data-search="snehulak jo nesb krimi detektivky glum" data-top>
   <a class="card-link" href="./kniha/snehulak-jo-nesbo/">
     <img class="cover cover-card" src="./covers/snehulak--jonesbo.webp" alt="Obálka: Sněhulák" loading="lazy" decoding="async">
 
@@ -634,7 +640,7 @@
 <section class="genre-section" data-genre-section style="--accent: #B6D7A8">
   <h2><a href="./zanr/roman/">román</a> <span class="count">28</span></h2>
   <ul class="grid">
-  <li class="card" data-search="atlas mraku david mitchell roman martas h">
+  <li class="card" data-search="atlas mraku david mitchell roman martas h" data-top>
   <a class="card-link" href="./kniha/atlas-mraku-david-mitchell/">
     <img class="cover cover-card" src="./covers/atlasmraku--davidmitchell.webp" alt="Obálka: Atlas mraků" loading="lazy" decoding="async">
 
@@ -644,7 +650,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="az uvidis more scarlett wilkova roman ada n">
+  <li class="card" data-search="az uvidis more scarlett wilkova roman ada n" data-top>
   <a class="card-link" href="./kniha/az-uvidis-more-scarlett-wilkova/">
     <img class="cover cover-card" src="./covers/azuvidismore--scarletwilkova.webp" alt="Obálka: Až uvidíš moře" loading="lazy" decoding="async">
 
@@ -674,7 +680,7 @@
   <span class="card-by">Ada N.</span>
 </li>
 
-  <li class="card" data-search="hana alena mornstajnova roman ada n">
+  <li class="card" data-search="hana alena mornstajnova roman ada n" data-top>
   <a class="card-link" href="./kniha/hana-alena-mornstajnova/">
     <img class="cover cover-card" src="./covers/hana--alenamornstajnova.webp" alt="Obálka: Hana" loading="lazy" decoding="async">
 
@@ -684,7 +690,7 @@
   <span class="card-by">Ada N.</span>
 </li>
 
-  <li class="card" data-search="ja claudius robert graves roman ada n">
+  <li class="card" data-search="ja claudius robert graves roman ada n" data-top>
   <a class="card-link" href="./kniha/ja-claudius-robert-graves/">
     <img class="cover cover-card" src="./covers/jaclaudius--robertgraves.webp" alt="Obálka: Já Claudius" loading="lazy" decoding="async">
 
@@ -694,7 +700,7 @@
   <span class="card-by">Ada N.</span>
 </li>
 
-  <li class="card" data-search="kafka na pobrezi haruki murakami roman ada n">
+  <li class="card" data-search="kafka na pobrezi haruki murakami roman ada n" data-top>
   <a class="card-link" href="./kniha/kafka-na-pobrezi-haruki-murakami/">
     <img class="cover cover-card" src="./covers/kafkanapobrezi--harukimurakami.webp" alt="Obálka: Kafka na pobřeží" loading="lazy" decoding="async">
 
@@ -754,7 +760,7 @@
   <span class="card-by">Ada N.</span>
 </li>
 
-  <li class="card" data-search="nezvladatelne ditko kardinala guzmana louis de bernieres roman martas h">
+  <li class="card" data-search="nezvladatelne ditko kardinala guzmana louis de bernieres roman martas h" data-top>
   <a class="card-link" href="./kniha/nezvladatelne-ditko-kardinala-guzmana-louis-de-bernieres/">
     <img class="cover cover-card" src="./covers/nezvladatelneditkokardinalaguzmana--louisdebernieres.webp" alt="Obálka: Nezvladatelné dítko kardinála Guzmána" loading="lazy" decoding="async">
 
@@ -764,7 +770,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="osloveni ze tmy ladislav fuks roman ada n">
+  <li class="card" data-search="osloveni ze tmy ladislav fuks roman ada n" data-top>
   <a class="card-link" href="./kniha/osloveni-ze-tmy-ladislav-fuks/">
     <img class="cover cover-card" src="./covers/oslovenizetmy--ladislavfuchs.webp" alt="Obálka: Oslovení ze tmy" loading="lazy" decoding="async">
 
@@ -804,7 +810,7 @@
   <span class="card-by">Ada N.</span>
 </li>
 
-  <li class="card" data-search="s eleganci jezka muriel barbery roman ada n">
+  <li class="card" data-search="s eleganci jezka muriel barbery roman ada n" data-top>
   <a class="card-link" href="./kniha/s-eleganci-jezka-muriel-barbery/">
     <img class="cover cover-card" src="./covers/selegancijezka--murielbarberyova.webp" alt="Obálka: S elegancí ježka" loading="lazy" decoding="async">
 
@@ -824,7 +830,7 @@
   <span class="card-by">Rissie</span>
 </li>
 
-  <li class="card" data-search="senor vivo a drogovy baron louis de bernieres roman martas h">
+  <li class="card" data-search="senor vivo a drogovy baron louis de bernieres roman martas h" data-top>
   <a class="card-link" href="./kniha/senor-vivo-a-drogovy-baron-louis-de-bernieres/">
     <img class="cover cover-card" src="./covers/senorvivoadrogovybaron--louisdebernieres.webp" alt="Obálka: Seňor Vivo a drogový baron" loading="lazy" decoding="async">
 
@@ -834,7 +840,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="sogun james clavell roman glum martas h">
+  <li class="card" data-search="sogun james clavell roman glum martas h" data-top>
   <a class="card-link" href="./kniha/sogun-james-clavell/">
     <img class="cover cover-card" src="./covers/sogun--jamesclavell.webp" alt="Obálka: Šógun" loading="lazy" decoding="async">
 
@@ -854,7 +860,7 @@
   <span class="card-by">Ada N.</span>
 </li>
 
-  <li class="card" data-search="tchaj pan james clavell roman martas h">
+  <li class="card" data-search="tchaj pan james clavell roman martas h" data-top>
   <a class="card-link" href="./kniha/tchaj-pan-james-clavell/">
     <img class="cover cover-card" src="./covers/tchajpan--jamesclavell.webp" alt="Obálka: Tchaj-pan" loading="lazy" decoding="async">
 
@@ -884,7 +890,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="valka o zadnici dona emmanuela louis de bernieres roman martas h">
+  <li class="card" data-search="valka o zadnici dona emmanuela louis de bernieres roman martas h" data-top>
   <a class="card-link" href="./kniha/valka-o-zadnici-dona-emmanuela-louis-de-bernieres/">
     <img class="cover cover-card" src="./covers/valkaozadnicidonaemmanuela--louisdebernieres.webp" alt="Obálka: Válka o zadnici Dona Emmanuela" loading="lazy" decoding="async">
 
@@ -894,7 +900,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="volani netvora patrick ness roman rissie">
+  <li class="card" data-search="volani netvora patrick ness roman rissie" data-top>
   <a class="card-link" href="./kniha/volani-netvora-patrick-ness/">
     <img class="cover cover-card" src="./covers/volaninetvora--patrickness.webp" alt="Obálka: Volání netvora" loading="lazy" decoding="async">
 
@@ -920,7 +926,7 @@
 <section class="genre-section" data-genre-section style="--accent: #FFF2CC">
   <h2><a href="./zanr/klasika/">klasika</a> <span class="count">9</span></h2>
   <ul class="grid">
-  <li class="card" data-search="hlava xxii joseph heller klasika rissie">
+  <li class="card" data-search="hlava xxii joseph heller klasika rissie" data-top>
   <a class="card-link" href="./kniha/hlava-xxii-joseph-heller/">
     <img class="cover cover-card" src="./covers/hlavaxxii--josephheller.webp" alt="Obálka: Hlava XXII" loading="lazy" decoding="async">
 
@@ -930,7 +936,7 @@
   <span class="card-by">Rissie</span>
 </li>
 
-  <li class="card" data-search="mistr a marketka michail bulgakov klasika rissie">
+  <li class="card" data-search="mistr a marketka michail bulgakov klasika rissie" data-top>
   <a class="card-link" href="./kniha/mistr-a-marketka-michail-bulgakov/">
     <img class="cover cover-card" src="./covers/mistramarketka--michailbulgakov.webp" alt="Obálka: Mistr a Markétka" loading="lazy" decoding="async">
 
@@ -940,7 +946,7 @@
   <span class="card-by">Rissie</span>
 </li>
 
-  <li class="card" data-search="obraz doriana greye oscar wilde klasika glum">
+  <li class="card" data-search="obraz doriana greye oscar wilde klasika glum" data-top>
   <a class="card-link" href="./kniha/obraz-doriana-greye-oscar-wilde/">
     <img class="cover cover-card" src="./covers/obrazdorianagreye--oscarwilde.webp" alt="Obálka: Obraz Doriana Greye" loading="lazy" decoding="async">
 
@@ -950,7 +956,7 @@
   <span class="card-by">Glum</span>
 </li>
 
-  <li class="card" data-search="prilis hlucni samota bohumil hrabal klasika ada n">
+  <li class="card" data-search="prilis hlucni samota bohumil hrabal klasika ada n" data-top>
   <a class="card-link" href="./kniha/prilis-hlucni-samota-bohumil-hrabal/">
     <img class="cover cover-card" src="./covers/prilishlucnisamota--bohumilhrabal.webp" alt="Obálka: Příliš hluční samota" loading="lazy" decoding="async">
 
@@ -970,7 +976,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="tulak po hvezdach jack london klasika rissie">
+  <li class="card" data-search="tulak po hvezdach jack london klasika rissie" data-top>
   <a class="card-link" href="./kniha/tulak-po-hvezdach-jack-london/">
     <img class="cover cover-card" src="./covers/tulakpohvezdach--jacklondon.webp" alt="Obálka: Tulák po hvězdách" loading="lazy" decoding="async">
 
@@ -990,7 +996,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="volani divociny jack london klasika rissie">
+  <li class="card" data-search="volani divociny jack london klasika rissie" data-top>
   <a class="card-link" href="./kniha/volani-divociny-jack-london/">
     <img class="cover cover-card" src="./covers/volanidivociny--jacklondon.webp" alt="Obálka: Volání divočiny" loading="lazy" decoding="async">
 
@@ -1000,7 +1006,7 @@
   <span class="card-by">Rissie</span>
 </li>
 
-  <li class="card" data-search="vyhodme ho z kola ven ken kesey klasika ada n">
+  <li class="card" data-search="vyhodme ho z kola ven ken kesey klasika ada n" data-top>
   <a class="card-link" href="./kniha/vyhodme-ho-z-kola-ven-ken-kesey/">
     <img class="cover cover-card" src="./covers/vyhodmehozkolaven--kenkesey.webp" alt="Obálka: Vyhoďme ho z kola ven" loading="lazy" decoding="async">
 
@@ -1042,7 +1048,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="podivuhodna historie sexu kate lister l faktu naucna l rissie">
+  <li class="card" data-search="podivuhodna historie sexu kate lister l faktu naucna l rissie" data-top>
   <a class="card-link" href="./kniha/podivuhodna-historie-sexu-kate-lister/">
     <img class="cover cover-card" src="./covers/podivuhodnahistoriesexu--katelister.webp" alt="Obálka: Podivuhodná historie sexu" loading="lazy" decoding="async">
 
@@ -1154,7 +1160,7 @@
   <span class="card-by">Martas H.</span>
 </li>
 
-  <li class="card" data-search="lepikove prisery john kenn mortensen jine rissie">
+  <li class="card" data-search="lepikove prisery john kenn mortensen jine rissie" data-top>
   <a class="card-link" href="./kniha/lepikove-prisery-john-kenn-mortensen/">
     <img class="cover cover-card" src="./covers/lepikoveprisery--johnkennmortensen.webp" alt="Obálka: Lepíkové příšery" loading="lazy" decoding="async">
 
@@ -1194,7 +1200,7 @@
   <span class="card-by">Ada N.</span>
 </li>
 
-  <li class="card" data-search="teorie king konga virginie despentes jine rissie">
+  <li class="card" data-search="teorie king konga virginie despentes jine rissie" data-top>
   <a class="card-link" href="./kniha/teorie-king-konga-virginie-despentes/">
     <img class="cover cover-card" src="./covers/teoriekingkonga--virginiedespentes.webp" alt="Obálka: Teorie King Konga" loading="lazy" decoding="async">
 
